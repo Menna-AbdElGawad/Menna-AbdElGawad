@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://menna-abdelgawad.github.io/my-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-EC4F86?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="www.linkedin.com/in/menna-abdelgawad-bb19b0279"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/menna-abdelgawad-bb19b0279"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:mennaabdelgawaad26@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
